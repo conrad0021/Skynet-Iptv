@@ -264,4 +264,30 @@ http://scriptandstream.nhely.hu/streams/viva-tv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://scriptandstream.nhely.hu/streams/cinemaster-4k.m3u8
 
+#EXTINF:-1 group-title="Prémium",PREMIER
+http://newserv3.torba.fun/hUL4PJK8KP/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",MARVEL
+http://newserv3.torba.fun/azdyPwYXxL/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",NETFLIX
+http://newserv3.torba.fun/JdrPGwUYT1/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",MOVIEFLIX
+http://newserv3.torba.fun/I9pDJRbMZD/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",MOVIE+
+http://newserv3.torba.fun/tgdx1Gv0Nb/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",DISASTER MOVIE
+http://newserv3.torba.fun/kEhqqjVk5d/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",FILM SHOW HORROR
+http://newserv3.torba.fun/x9LrRy6OFv/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",COMEDY CHANNEL
+http://newserv3.torba.fun/Bi5AE4GaWQ/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",LEGEND
+http://newserv3.torba.fun/yRJxzOgb7V/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",RETRO FILM
+http://newserv3.torba.fun/1Uvn1dHQwd/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",CANAL ACTION
+http://newserv3.torba.fun/YvXXEc286G/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",Black & White
+http://newserv3.torba.fun/RVwtK2PwuN/mpegts?token=8t8ZAs1QZ7MzSptB
+#EXTINF:-1 group-title="Prémium",ROMANTIC ZONE HD
+http://newserv3.torba.fun/MBckXmDNYD/mpegts?token=8t8ZAs1QZ7MzSptB
 
