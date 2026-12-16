@@ -501,6 +501,33 @@ http://scriptandstream.nhely.hu/scripts/ok.ru.php?id=4742600793632
 http://s01.diazol.hu:9150/live.m3u8
 #EXTINF:-1 group-title="Film",Mr Bean Live
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
+#EXTINF:-1 group-title="Film",Törpapa_tv
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=Daddy_Smurf_tv
+#EXTINF:-1 group-title="Film",Mokeptv
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=mokeptv
+#EXTINF:-1 group-title="Film",From-tv
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=from-tv
+#EXTINF:-1 group-title="Film",Film-2
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=film-2
+#EXTINF:-1 group-title="Film",Maxinow2
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=maxinow2
+#EXTINF:-1 group-title="Film",Gaby-filmwekend
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=gaby-filmwekend
+#EXTINF:-1 group-title="Film",Filmkedvencek
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=filmkedvencek
+#EXTINF:-1 group-title="Film",Gaby71film
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=gaby71film
+#EXTINF:-1 group-title="Film",Cherry
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=cherry
+#EXTINF:-1 group-title="Film",Spintv hungary
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=spintvhungary
+#EXTINF:-1 group-title="Film",Yellow-gipsy
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=yellow-gipsy
+#EXTINF:-1 group-title="Film",Mr.Bean
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=mrbean
+#EXTINF:-1 group-title="Film",Sorozatkedvenc
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=sorozatkedvenc
+
 
 #EXTINF:-1 tvg-id="EuronewsHungarian.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Helyi",Euronews Hungarian (720p)
 https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
@@ -530,18 +557,16 @@ https://tv.dragonhall.hu:443/live/dragonhall.m3u8
 #KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 http://scriptandstream.nhely.hu/scripts/ok.ru.php?id=8885300370976
-#EXTINF:-1 group-title="Gyerek",Tom and Jerry
-https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
-#EXTINF:-1 tvg-id="SmurfTV.us@SD" tvg-logo="https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg" group-title="Gyerek",Smurf TV (480p)
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
-#EXTINF:-1 tvg-id="TomAndJerry.do@HD" tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1750373428" group-title="Gyerek",Tom And Jerry (720p)
-https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
 #EXTINF:-1 tvg-id="LegoChannel.us@SD" tvg-logo="https://i.imgur.com/xePwW13.png" group-title="Gyerek",The LEGO Channel (1080p)
 https://dltiqboxjw21d.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="LEGOKidsTV.us@SD" tvg-logo="https://i.imgur.com/tMfEsVr.png" group-title="Gyerek",LEGO Kids TV
 https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8
 #EXTINF:-1 tvg-id="PlutoTVPokemon.us@UK" tvg-logo="https://i.imgur.com/GEbRABE.png" group-title="Gyerek",Pokémon
 https://jmp2.uk/plu-6683cd71a1d7ad000866ec6a.m3u8
+#EXTINF:-1 group-title="Gyerek",Tomandjerry
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=tomandjerry
+#EXTINF:-1 group-title="Gyerek",Yellow-kids
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=yellow-kids
 
 #EXTINF:-1 group-title="Sport",Bunyó tv
 https://iptv02.eurocable.co.hu:15400/ECS-BUNYOTVFTA/index.fmp4.m3u8
@@ -716,7 +741,22 @@ http://k4.usastreams.com/videotour/videotour/playlist.m3u8
 https://cloudvideo.servers10.com:8081/8016/index.m3u8
 #EXTINF:-1 tvg-id="XPTV1.es" tvg-logo="https://i.imgur.com/Ty7GkoN.png" group-title="Zene",XPTV1 (720p)
 https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
-
+#EXTINF:-1 group-title="Zene",Musicmax
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=Musicmax
+#EXTINF:-1 group-title="Zene",Gabykoncert
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=gabykoncert
+#EXTINF:-1 group-title="Zene",Mtvmusic
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=mtvmusic
+#EXTINF:-1 group-title="Zene",Retro-80s tv
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=retro-80stv
+#EXTINF:-1 group-title="Zene",MCM
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=mcm
+#EXTINF:-1 group-title="Zene",Music tv
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=cs-musictv
+#EXTINF:-1 group-title="Zene",Discopop tv
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=disco_pop_tv
+#EXTINF:-1 group-title="Zene",MTV 00
+http://scriptandstream.nhely.hu/scripts/catcast.php?channel=mtv-00s
 
 #EXTINF:-1 tvg-id="FLS_6721226853bb4ab784918230" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/fd3fc7e3-dfd0-4ac8-9527-235f90bee746" group-title="Sport",Big 12 Network
 https://amg01258-amg01258c7-freelivesports-emea-5671.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-big12network-freelivesportsemea/playlist.m3u8?channel_name=Big%2012%20Network&content_genre=Basketball%2CFootball%2CSport&ic=IAB17%2CIAB17-12%2CIAB17-26&provider=FreeLiveSports&us_privacy=[US_PRIVACY]&gdpr=[GDPR]&gdpr_consent=[CONSENT_STRING]&coppa=0&content_livestream=1&p=sportstribal&url=[REF]&lmt=[LAT]&did=[DEVICE_ID]
@@ -919,3 +959,63 @@ https://a38d899367d24b1197db60dedfa80262.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="FLS_6675bde91de4405de4d48712" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/fd143394-5285-40a8-adca-a50243e58288" group-title="Sport",Popular Science
 https://amg13231-actve-amg13231c5-sportstribal-emea-1269.playouts.now.amagi.tv/playlist/amg13231-actvefast-powder-sportstribalemea/playlist.m3u8?channel_name=Popular%20Science&content_genre=Entertainment&ic=IAB1-7&provider=FreeLiveSports&us_privacy=[US_PRIVACY]&gdpr=[GDPR]&gdpr_consent=[CONSENT_STRING]&coppa=0&content_livestream=1&p=sportstribal&url=[REF]&lmt=[LAT]&did=[DEVICE_ID]
 
+#EXTINF:-1 group-title="XXX",Черная хроника 1: Порочный профессор
+https://video1.tizam.cc/vk/PlanteContre1.mp4
+#EXTINF:-1 group-title="XXX",Черная хроника 2: Порочный министр
+https://video1.tizam.cc/vk/PlanteContre2.mp4
+#EXTINF:-1 group-title="XXX",Черные кружева и Белая Ложь
+https://video2.tizam.cc/files/1197924/tv_hhh_perevod_na_russkiy...mp4
+#EXTINF:-1 group-title="XXX",Шаловливая Няня
+https://video1.tizam.cc/old_films/AuPair.mp4
+#EXTINF:-1 group-title="XXX",Шальные деньги
+https://video1.tizam.cc/files/2555488/easy_money__s_russkim_perevodom.mp4
+#EXTINF:-1 group-title="XXX",Шах и мат: Непристойное предложение
+https://video1.tizam.cc/films/Checkmate-Obscene-Propo.mp4
+#EXTINF:-1 group-title="XXX",Шелковые Чулки: Чёрная Вдова
+https://video2.tizam.cc/files/2221090/shelkovye_chulki__chernaya_vdova__1.mp4
+#EXTINF:-1 group-title="XXX",Шестой элемент
+https://video2.tizam.cc/files/2311914/sex_th_element.mp4
+#EXTINF:-1 group-title="XXX",Шлюхи Новой Волны 03
+https://video1.tizam.cc/films/shlyuhi_novoj_volny_03.mp4
+#EXTINF:-1 group-title="XXX",Шлюхи и бриллианты
+https://video2.tizam.cc/files/2331810/shlyuhi_i_brillianty___lyubov_v_arendu.mp4
+#EXTINF:-1 group-title="XXX",Эдем
+https://video1.tizam.cc/old_films/Eden1.mp4
+#EXTINF:-1 group-title="XXX",Экзотические Иллюзии
+https://video1.tizam.cc/old_films/ExoticIllusions.mp4
+#EXTINF:-1 group-title="XXX",Экзотические Эллюзии 2
+https://video1.tizam.cc/old_films/ExoticIllusions2.mp4
+#EXTINF:-1 group-title="XXX",Экстаз Фламенко
+https://video1.tizam.cc/films/FlamencoEcstasy.mp4
+#EXTINF:-1 group-title="XXX",Элли становится Дикой
+https://video2.tizam.cc/files/1669459/ally_goes_on_the_wild_side.mp4
+#EXTINF:-1 group-title="XXX",Эмоции
+https://video1.tizam.cc/films/Emotions.mp4
+#EXTINF:-1 group-title="XXX",Эпизод 2
+https://video1.tizam.cc/old_films/PornWarsEpisode2.mp4
+#EXTINF:-1 group-title="XXX",Эротические Приключения Трех Мушкетеров 1
+https://video2.tizam.cc/files/1206378/eroticheskie_priklyucheniya_treh_mushketerov___the_erotic_adventures_of_the_three_musketeers__1992.mp4
+#EXTINF:-1 group-title="XXX",Эротические Сны Аладдина
+https://video2.tizam.cc/films/Aladdin.mp4
+#EXTINF:-1 group-title="XXX",Это Жизнь
+https://video1.tizam.cc/old_films/Life-1.mp4
+#EXTINF:-1 group-title="XXX",Это не Охотники За Привидениями
+https://video2.tizam.cc/files/2215178/eto_ne_ohotniki_za_privideniyami_hhh___2011__rus.mp4
+#EXTINF:-1 group-title="XXX",5 ключей к наслаждению
+https://video2.tizam.cc/files/1570634/5_klyuchey_k_naslazhdeniyu_1_cd.mp4
+#EXTINF:-1 group-title="XXX",В объятиях тьмы
+https://video1.tizam.cc/old_films/TheArmsOfEvilRUS.mp4
+#EXTINF:-1 group-title="XXX",Визит в попу
+https://video2.tizam.cc/files/2102604/vizit_v_popu.mp4
+#EXTINF:-1 group-title="XXX",Вспоминая закаты
+https://video1.tizam.cc/old_films/PrivateTropical14SunsetMemories.mp4
+#EXTINF:-1 group-title="XXX",Второе причастие
+https://video2.tizam.cc/files/1666801/vtoroe_prichastie.mp4
+#EXTINF:-1 group-title="XXX",Девушки Байкеров
+https://video1.tizam.cc/old_films/RidersThrobbingChoppers.mp4
+#EXTINF:-1 group-title="XXX",Долгая ночь
+https://video1.tizam.cc/old_films/WholeNight.mp4
+#EXTINF:-1 group-title="XXX",Дон Сальваторе
+https://video2.tizam.cc/files/1587676/don_salvatore_1995.mp4
+#EXTINF:-1 group-title="XXX",Живой секс
+https://video1.tizam.cc/old_films/RealityDerReizerwischtzuwerden.mp4
