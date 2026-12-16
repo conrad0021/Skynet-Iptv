@@ -243,3 +243,25 @@ http://193.33.39.108:9007/play/a00p
 http://193.33.39.108:9000/play/a05r
 #EXTINF:-1 group-title="Skynet-Tv",Zenebutik
 http://london-cache-2.antik.sk:81/live/zenebutik/index.m3u8
+
+#EXTM3U x-tvg-url="http://scriptandstream.nhely.hu/scripts/cinemastergroup/cine-epg.xml" url-tvg="http://scriptandstream.nhely.hu/scripts/cinemastergroup/cine-epg.xml"
+#EXTINF:-1 tvg-id="cinemaster" tvg-name="Cinemaster" tvg-logo="https://img.catcast.tv/uploads/19092026/logos/15170-6aaea6c7536c0.jpg" group-title="Cinemaster Group" catchup="default" catchup-days="7" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster.m3u8?utc=${utc}" ,Cinemaster
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/cinemaster.m3u8
+#EXTINF:-1 tvg-id="cinemaster2" tvg-name="Cinemaster 2" tvg-logo="https://img.catcast.tv/uploads/19092026/logos/15170-6aaea6d801506.jpg" group-title="Cinemaster Group" catchup="default" catchup-days="7" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8?utc=${utc}" ,Cinemaster 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8
+#EXTINF:-1 tvg-id="retrotv" tvg-name="Retro TV" tvg-logo="https://img.catcast.tv/uploads/19092026/logos/15170-6aaea6df9c842.jpg" group-title="Cinemaster Group" catchup="default" catchup-days="7" catchup-source="http://scriptandstream.nhely.hu/streams/retro-tv.m3u8?utc=${utc}" ,Retro TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/retro-tv.m3u8
+#EXTINF:-1 tvg-id="besthits" tvg-name="Best Hits" tvg-logo="https://img.catcast.tv/uploads/19092026/logos/15170-6aaea6ec965df.jpg" group-title="Cinemaster Group" catchup="default" catchup-days="7" catchup-source="http://scriptandstream.nhely.hu/streams/best-hits.m3u8?utc=${utc}" ,Best Hits
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/best-hits.m3u8
+#EXTINF:-1 tvg-id="vivatv" tvg-name="VIVA TV" tvg-logo="https://img.catcast.tv/uploads/18102026/logos/15170-6ad5331897cec.jpg" group-title="Cinemaster Group" catchup="default" catchup-days="7" catchup-source="http://scriptandstream.nhely.hu/streams/viva-tv.m3u8?utc=${utc}" ,VIVA TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/viva-tv.m3u8
+#EXTINF:-1 tvg-id="cinemaster4k" tvg-name="Cinemaster 4K" tvg-logo="https://cinemastergroup.github.io/online-tv/logo/cinemaster+4k-onscreen.png" group-title="Cinemaster Group" catchup="default" catchup-days="7" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster-4k.m3u8?utc=${utc}" ,Cinemaster 4K
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/cinemaster-4k.m3u8
+
+
